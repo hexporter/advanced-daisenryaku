@@ -10,7 +10,7 @@
 "Enemy battles" = "Combates enemigos"
 
 [graphics]
-credits = "Gracias a"
+credits = "Cortesía de"
 
 [captions]
 "000EF2" = ["Tratado de Versalles"]
@@ -55,7 +55,7 @@ credits = "Gracias a"
 "0EF8DB" = "Error 29: Elija una unidad enemiga"
 "0EF8EE" = "Error 30: Experiencia insuficiente"
 "0EF8FE" = "Error 31: Aquí no se puede evolucionar"
-"0EF916" = "Error 32: Aquí no se puede reformar"
+"0EF916" = "Error 32: Aquí no se puede mejorar"
 "0EF92E" = "Error 33: Límite de unidades alcanzado"
 "0EF93F" = "Error 34: No hay partida guardada"
 "0EF950" = "Error 35: Hay otra unidad en ese terreno"
@@ -72,10 +72,10 @@ credits = "Gracias a"
 "0EFA48" = "Error 46: No durante el desarrollo"
 "0EFA5F" = "Error 47: Obstáculo en el camino"
 "0EFA77" = "Error 48: No modificable en campaña"
-"0EFA8D" = "Error 49: No puede reformarse más"
+"0EFA8D" = "Error 49: No puede mejorarse más"
 
 # --- text-menu.toml: weather, climate
-"0EF109" = "Claro"
+"0EF109" = "Desp."
 "0EF10C" = "Nubes"
 "0EF10F" = "Lluvia"
 "0EF112" = "Torm."
@@ -116,7 +116,7 @@ credits = "Gracias a"
 "0EF2B5" = "Cargar"
 "0EF2BA" = "Defen."
 "0EF2BE" = "Evol."
-"0EF2C3" = "Reform."
+"0EF2C3" = "Mejora"
 "0EF2C8" = "Lucha"
 "0EF2CB" = "Volver"
 "0EF2D0" = "Recog."
@@ -132,7 +132,7 @@ credits = "Gracias a"
 "0EF2F7" = "Fuego"
 "0EF2FA" = "Defen."
 # unit stats
-"0EF301" = "Coste reforma"
+"0EF301" = "Coste mejora"
 "0EF30A" = "Veloc."
 "0EF30F" = "Def. aire"
 "0EF315" = "Mov."

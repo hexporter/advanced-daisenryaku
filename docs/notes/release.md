@@ -121,5 +121,5 @@ rewritten to `@executable_path/../Frameworks/…`.
      iconset).
 5. **Bundle identifier:** `io.github.hexporter.advanced-daisenryaku` (`BUNDLE_ID=…` overrides);
    keep it stable, macOS keys permissions and preferences on it.
-6. Version comes from `project(… VERSION …)` in `recomp/CMakeLists.txt` (0.1.1), the build
+6. Version comes from `project(… VERSION …)` in `recomp/CMakeLists.txt` (0.1.2), the build
    field is `git describe` (`-dirty` with uncommitted changes).

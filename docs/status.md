@@ -21,7 +21,8 @@ What the port does as of 18.11.2026. Details are in `notes/` (index: `notes/READ
   (`translation-rom.md`, "Language block").
 - **German, French and Spanish translations complete** (`translation/de`, `fr`, `es`, from the
   English): menus, commands, errors, names, intro captions, briefings and result texts,
-  epilogue; not reviewed by a reader (`translation/glossary-<code>.md` list the choices).
+  epilogue; the Spanish glossary is reviewed by a native reader, German and French are not
+  (`translation/glossary-<code>.md` list the choices).
   The tr ROM is 3 MiB for that (`translation-rom.md`, "Layout").
 - **HD presentation** (F10): every line rendered again at 4x; all text set with Nunito Sans;
   art pipeline ready, no redrawn art (`hd-graphics.md`).

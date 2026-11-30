@@ -199,6 +199,9 @@ def latin_glyphs(rom):
     u = glyphs["u"]
     w = len(u)
     glyphs["ü"] = [c | ((1 << 3) if i in (1, 2, w - 3, w - 2) else 0) for i, c in enumerate(u)]
+    # í: the dotless stem of "i" with a 3 px acute rising to the right in rows 1–3.
+    i = [c & ~((1 << 1) | (1 << 2)) for c in glyphs["i"]]
+    glyphs["í"] = [c | (1 << (3 - n)) for n, c in enumerate(i)]
     return glyphs
 
 
